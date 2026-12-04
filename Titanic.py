@@ -32,9 +32,9 @@ def Ageclass(x) :
 
 #you can also use this code
 #df["AgeGroup"] = pd.cut(
-    df["Age"],
-    bins=[0, 12, 59, 120],
-    labels=["child", "adult", "senior"]
+    #df["Age"],
+    #bins=[0, 12, 59, 120],
+    #labels=["child", "adult", "senior"])
 
 df["Age"] = df["Age"].fillna(df["Age"].median())
 df["AgeGroup"] = df["Age"].apply(Ageclass)
