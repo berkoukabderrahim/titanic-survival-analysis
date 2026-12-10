@@ -53,4 +53,3 @@ f= df.sort_values("Fare", ascending=False)
 print(f)
 print(df.groupby(["Pclass", "Sex"])["Survived"].mean())
 df.to_csv("titanic_clean.csv", index=False)
-
